@@ -1,0 +1,43 @@
+Body{
+        Margin: 20px;
+       background-color: aquamarine;
+       
+   
+    } 
+
+    h1,h2{
+        color: rgb(10, 10, 10);
+        border-bottom: 1px solid grey;
+        padding-bottom: 5px;
+        font-size: 20px;
+        font-style: italic;
+        font-family: 'Times New Roman', Times, serif;
+        background-color: rgb(132, 144, 146);
+        padding: 5px;
+ 
+    }
+    h2:hover {
+        color: white;
+        
+
+    }
+    p{
+        line-height:1.6;
+        text-align: justify;
+    }
+    ul , ol{
+        line-height: 1.6;
+        margin-left: 20px;
+        
+    }
+
+    a{
+        color: green;
+        text-decoration: none;
+    }
+    header{
+        background-color: gray;
+    }
+
+
+    
